@@ -5,6 +5,10 @@
     padding: 0px;
 }
 
+body {
+    background-image: url(imagensdefundo/walpaper.avif);
+}
+
 header {
     text-align: center;
     background-image: linear-gradient(to bottom, blue, black);
